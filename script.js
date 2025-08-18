@@ -7,7 +7,7 @@ for (let i = 1; i <= 5; i++) {
     // Find the product of numbers from 1 to 5.
 let product = 0;
 for (let i = 1; i <= 5; i++) {
-    product += i;}
+    product *= i;}
     alert("The product of numbers from 1 to 5 is: " + product); 
 
 
